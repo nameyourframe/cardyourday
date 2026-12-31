@@ -60,3 +60,5 @@ Nobody but you. The names are processed only in your browser.
 - Deutsch: https://nameyourframe.github.io/cardyourday/de.html
 - Español: https://nameyourframe.github.io/cardyourday/es.html
 - Français: https://nameyourframe.github.io/cardyourday/fr.html
+- Nederlands: https://nameyourframe.github.io/cardyourday/nl.html
+- Português: https://nameyourframe.github.io/cardyourday/pt.html
